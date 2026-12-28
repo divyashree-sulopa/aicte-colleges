@@ -1,0 +1,33 @@
+16:42 6428 to look for, 0 done before
+16:43 10/6428 tried, 5 found
+16:45 6410 to look for, 18 done before
+16:46 11/6410 tried, 2 found
+16:48 50/6410 tried, 10 found
+16:54 6320 to look for, 108 done before
+16:56 282/6320 tried, 62 found
+16:58 654/6320 tried, 114 found
+16:59 5753 to look for, 675 done before
+17:01 287/5753 tried, 135 found
+17:03 558/5753 tried, 158 found
+17:05 877/5753 tried, 192 found
+17:07 1224/5753 tried, 226 found
+17:09 1643/5753 tried, 266 found
+17:11 2001/5753 tried, 302 found
+17:13 2298/5753 tried, 336 found
+17:15 2649/5753 tried, 371 found
+17:17 2913/5753 tried, 404 found
+17:19 3061/5753 tried, 419 found
+17:21 3323/5753 tried, 444 found
+17:23 3612/5753 tried, 474 found
+17:25 3943/5753 tried, 525 found
+17:27 4338/5753 tried, 556 found
+17:30 4368/5753 tried, 560 found
+17:32 4379/5753 tried, 561 found
+17:34 4426/5753 tried, 562 found
+17:36 4439/5753 tried, 567 found
+17:38 4443/5753 tried, 567 found
+17:41 4450/5753 tried, 568 found
+17:43 4452/5753 tried, 568 found
+17:45 4471/5753 tried, 569 found
+17:55 0 to look for, 5151 done before
+finished 0/0, 0 found

@@ -1,0 +1,17 @@
+24 Dec 16:35 waiting for the main run to finish
+24 Dec 16:41 waiting for the main run to finish
+24 Dec 17:05 waiting for the main run to finish
+24 Dec 22:57 waiting for the main run to finish
+24 Dec 23:53 main run finished
+24 Dec 23:53 Excel refreshed
+24 Dec 23:54 2598 websites to visit: {'doubtful match': 39, 'to do': 2535, 'no contact yet': 24} | left out, not college websites: {'facebook.com': 1}
+25 Dec 00:17 websites visited: finished 2598/2598 in 1414s encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xAF
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xAF
+encoding error : input conversion failed due to input error, bytes 0x8D 0xE0 0xA4 0xAF
+
+25 Dec 00:17 Excel refreshed
+25 Dec 00:47 second try in Chrome: finished 110, 56 now have a contact, 1787s 
+25 Dec 22:57 second try in Chrome: finished 77, 77 now have a contact, 79791s 
+25 Dec 22:58 second try in Chrome: finished 0, 0 now have a contact, 21s 
+25 Dec 22:58 Excel refreshed
+25 Dec 22:58 STEP 4 COMPLETE
